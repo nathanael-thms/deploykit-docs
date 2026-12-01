@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://deploykit.nattho.com/sitemap.xml
