@@ -20,7 +20,7 @@ site_name = "php-deploykit"
 # meaningful description of the site content for use by search engines.
 #
 # Read more: https://zensical.org/docs/setup/basics/#site_description
-site_description = "The documentation for the php-deploykit project"
+site_description = "Documentation for php-deploykit, a zero-downtime Bash deployment tool for PHP and Laravel applications on Linux with symlink releases, webhooks, and instant rollbacks."
 
 # The site_author attribute. This is used in the HTML head element.
 #
@@ -37,7 +37,7 @@ site_url = "https://deploykit.nattho.com"
 #
 # Read more: https://zensical.org/docs/setup/basics/#copyright
 copyright = """
-Copyright &copy; 2026 Nathanael Thomas
+Copyright &copy; 2026 <a href="https://nattho.com">Nathanael Thomas</a>
 """
 
 # Zensical supports both implicit navigation and explicitly defined navigation.
